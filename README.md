@@ -1,4 +1,6 @@
 <div align="center">
+
+the ocean rewards those who praise it's everloving beauty.  
  
 ![](https://i.pinimg.com/originals/45/da/29/45da2962c82d92c7d1e1b045d73507af.gif)
 
