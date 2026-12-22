@@ -11,10 +11,11 @@ the ocean rewards those who praise it's everloving beauty.
 
 sharkie <img width="35" height="35" alt="54927-gummysharks" src="https://github.com/user-attachments/assets/2eb922cc-1934-4168-8b97-de102a641bec" /> 18
 
-any / all pronouns are fine!! .... plural, bpd, audhd shark.
+masc terms, any/all work too .... plural, bpd, audhd shark.
 
 i block freely , though not often
 
+my lovely straw, please send me any gimmick! https://sharkiegummy.straw.page 
 ㅤ
 ![](https://media.discordapp.net/attachments/1477119734305652878/1543664120719613994/stamp.png?ex=6a95b0be&is=6a945f3e&hm=2622da3f4c3c77c22a134d6018ace8bc82b1e4338afb05857da19914ce68de87&=&format=webp&quality=lossless)
 ![](https://media.discordapp.net/attachments/1477119734305652878/1543664648426102847/stamp_1.png?ex=6a95b13c&is=6a945fbc&hm=d31ac23ca5a03538522161792d3b874a52b6ed6a41dc72310d773fa36921d184&=&format=webp&quality=lossless)
