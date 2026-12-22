@@ -2,7 +2,7 @@
 
 the ocean rewards those who praise it's everloving beauty.  
  
-<img width="540" height="304" alt="OceanBanner" src="https://github.com/user-attachments/assets/24a722a4-0611-416e-970f-bddafac0848b" />
+![](https://cdn.discordapp.com/attachments/1585073448672305163/1585073538669346837/35b6570c69c7b0b8ca1d3014a44b2ea5_1.gif?ex=6b2c5644&is=6b2b04c4&hm=8070626c16b66187e187b7861c4beff0450d39f6b64c0d7be0949147c682db20&)
 
 
 
