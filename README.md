@@ -6,8 +6,7 @@ the ocean rewards those who praise it's everloving beauty.
 
 
 
-sharkie ㅤ<img width="112" height="112" alt="54927-gummysharks" src="https://github.com/user-attachments/assets/565304df-bd4e-4dd0-8fc1-9720ddcbf851" />
-ㅤ18
+sharkie ㅤ18
 
 any / all pronouns are fine!! .... plural
 
