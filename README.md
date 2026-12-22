@@ -7,9 +7,7 @@ the ocean rewards those who praise it's everloving beauty.
 
 sharkie <img width="35" height="35" alt="54927-gummysharks" src="https://github.com/user-attachments/assets/2eb922cc-1934-4168-8b97-de102a641bec" /> 18
 
-any / all pronouns are fine!! .... plural
-
-almost always off tab
+any / all pronouns are fine!! .... plural, bpd, audhd shark.
 
 i block freely , though not often
 
