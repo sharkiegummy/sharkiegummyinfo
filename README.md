@@ -32,12 +32,3 @@ i block freely , though not often
 ![](https://cdn.discordapp.com/attachments/1555684631213383731/1555684658270830723/qE3dXwAAAAZJREFUAwBwk67UkzJK8QAAAABJRU5ErkJggg.png?backend=b2&ex=6ac16bbd&is=6ac01a3d&hm=58c1977bde4fc0eeb19fcd10d848258d493d596ffa3374a2721cd71cb54ee2bf&)
 ![](https://cdn.discordapp.com/attachments/1555684631213383731/1555685018389450863/LJnhkAAAABklEQVQDAKHKyEJEfHtiAAAAAElFTkSuQmCC.png?backend=b2&ex=6ac16c13&is=6ac01a93&hm=49c585745cbe634603f1d8157553b92b749e4c33704703f5bd4d4eb05045be3d&)
 
-
-![](https://64.media.tumblr.com/448226cc6abc334217aa6e2cbc17d506/6e4a2fac2e84088d-a3/s100x200/41d8f7e123eadfbe33132862bbe1f848821f0e18.gifv)
-![](https://64.media.tumblr.com/b3a727b90181a97ee834856af9760653/d4943d8763268bce-65/s100x200/72cd794ab13a3ab70a7726bf5056546ddcfede5c.gifv)
-![](https://cdn.discordapp.com/attachments/1555684631213383731/1555686283626414260/stamp_1.gif?backend=b2&ex=6ac16d41&is=6ac01bc1&hm=6b3efc82fd9c1f486b61769d1b0f7ced3bc3213096a1dc9cc977b49e7d5e891d&)
-![](https://64.media.tumblr.com/532d40973f541c58e58a7e666de0edf2/3366eb0736189e92-94/s100x200/d7e8ae68da3b55c29b230f6366f17e35c98f7584.gifv)
-![](https://64.media.tumblr.com/e8031b4a740540a305021a11aecaf551/ed55b03746e32bda-1f/s250x400/30908af7be31f855e215e2958f40311095ae5bc8.pnj)
-
-
-![](https://cdn.discordapp.com/attachments/1555684631213383731/1555698667313299467/stamp_3.gif?backend=b2&ex=6ac178c9&is=6ac02749&hm=23bd0cac6a5a1aa6fe4cfbf56ab66655cacad49038fd6a0c88ef43c4ad58a2bc&)
