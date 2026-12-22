@@ -2,7 +2,7 @@
 
 the ocean rewards those who praise it's everloving beauty.  
  
-![](https://i.pinimg.com/originals/45/da/29/45da2962c82d92c7d1e1b045d73507af.gif)
+![](https://i.pinimg.com/originals/35/b6/57/35b6570c69c7b0b8ca1d3014a44b2ea5.gif)
 
 sharkie ㅤ![](https://64.media.tumblr.com/714b6caf54dd9e38536638d20018db7e/f5b8ad3a70769dbd-1c/s75x75_c1/ae95dbdb7a2067b8bb0396d62c2232e57bfe8101.gifv)ㅤ18
 
