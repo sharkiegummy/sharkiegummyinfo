@@ -4,7 +4,10 @@ the ocean rewards those who praise it's everloving beauty.
  
 <img width="540" height="304" alt="OceanBanner" src="https://github.com/user-attachments/assets/24a722a4-0611-416e-970f-bddafac0848b" />
 
-sharkie ㅤ![](https://64.media.tumblr.com/714b6caf54dd9e38536638d20018db7e/f5b8ad3a70769dbd-1c/s75x75_c1/ae95dbdb7a2067b8bb0396d62c2232e57bfe8101.gifv)ㅤ18
+
+
+sharkie ㅤ<img width="112" height="112" alt="54927-gummysharks" src="https://github.com/user-attachments/assets/565304df-bd4e-4dd0-8fc1-9720ddcbf851" />
+ㅤ18
 
 any / all pronouns are fine!! .... plural
 
