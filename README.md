@@ -16,7 +16,7 @@ masc terms, any/all work too .... plural, bpd, audhd shark.
 i block freely , though not often
 
 my lovely straw, please send me any gimmick! https://sharkiegummy.straw.page 
-
+you can also get to know a little about me there too (˶ˆᗜˆ˵)
 
 
 
